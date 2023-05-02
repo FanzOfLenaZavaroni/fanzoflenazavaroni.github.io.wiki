@@ -1,6 +1,6 @@
-The script below checks for the current day and month and then jumps to an HTML page with the format /onthisday/mm/mm-dd.html
+The script below checks for the current day and month and then jumps to an HTML page with the format /onthisday/mm/mm-dd
 
-Where "mm" is the month as a numerical value and "dd" is the day also as a numerical value so for example, an on this day for 14 January would have a path and URL of /onthisday/01/01-14.html the following path would include the website's complete URL which would for the Fanz of Lena Zavaroni website be https://fanzoflenazavaroni.github.io/onthisday/01/01-14.html
+Where "mm" is the month as a numerical value and "dd" is the day also as a numerical value so for example, an on this day for 14 January would have a path and URL of /onthisday/01/01-14.html the following path would include the website's complete URL which would for the Fanz of Lena Zavaroni website be https://fanzoflenazavaroni.github.io/onthisday/01/01-14
 
 There is also an HTML page I have called "/onthisday/sorry.html" which can be used if there is not an On This Day for a particular day, where you can explain that you have no known details for that day and provide the previous day's details and the next day's details or request details if there are details for the day that you are not aware of. this saves you from creating individual pages for each unknown date but you can create individual pages if you wish to.
 
