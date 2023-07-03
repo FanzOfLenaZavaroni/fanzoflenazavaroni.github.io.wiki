@@ -1,0 +1,1 @@
+If you have posts that does not have a date or only part of a date Google may report errors in your sitemap.xml the quick fix for this is to add the following line to the frontmatter of the related post <code>last_modified_at: [full-date]</code>. This should fix the sitmap.xml error reported by Google Search Console.
