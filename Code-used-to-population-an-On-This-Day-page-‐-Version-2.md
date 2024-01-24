@@ -15,7 +15,7 @@ On this repo each of the On This day files is saved in a folder called `onthisda
 `{% if site.categories.OnThisDay1January == null %}`
 `{% else %}`
 `{% for post in site.categories.OnThisDay1January reversed %}`
-`<strong>{{ post.before }} {{ post.date | date: "%e %B %Y" }} {{ post.after }}</strong>`
+`<strong>{{ post.before }}{{ post.date | date: "%e %B %Y" }}{{ post.after }}</strong>`
 `<ul>`
 `<li> ——: <a href="{{ post.url }}"><strong>{{ post.maintitle }}</strong> - {{ post.post_description }}</a></li>`
 `</ul>`
@@ -25,7 +25,7 @@ On this repo each of the On This day files is saved in a folder called `onthisda
 `{% if site.categories.Repeat1January == null %}`
 `{% else %}`
 `{% for post in site.categories.Repeat1January reversed %}`
-`<strong>{{ post.before }} {{ post.date | date: "%e %B %Y" }} {{ post.after }}</strong>`
+`<strong>{{ post.before }}{{ post.date | date: "%e %B %Y" }}{{ post.after }}</strong>`
 `<ul>`
 `<li> ——: <a href="{{ post.url }}"><strong>{{ post.maintitle }}</strong> - {{ post.post_description }}</a></li>`
 `</ul>`
