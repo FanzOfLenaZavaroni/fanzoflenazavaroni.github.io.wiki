@@ -8,6 +8,7 @@ On this repo each of the On This day files is saved in a folder called `onthisda
 
 **Note:** On your own repo you will need to change `post.maintitle` to `post.title` as on this repo `title` and `maintitle` frontmatter provide slightly different versions of the page title.
 
+```
 {% if site.categories.OnThisDay1July == null %}
 <h3>Sorry no known details for today</h3>
 {% else %}
@@ -18,3 +19,4 @@ On this repo each of the On This day files is saved in a folder called `onthisda
 </ul>
 {% endfor %}
 {% endif %}
+```
