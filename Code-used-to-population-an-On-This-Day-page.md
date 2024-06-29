@@ -8,26 +8,13 @@ On this repo each of the On This day files is saved in a folder called `onthisda
 
 **Note:** On your own repo you will need to change `post.maintitle` to `post.title` as on this repo `title` and `maintitle` frontmatter provide slightly different versions of the page title.
 
-`{% if site.categories.OnThisDay1January == null and site.categories.Repeat1January == null %}`
-`<strong>Sorry no known details for today</strong>`
-`{% endif %}`
-
-`{% if site.categories.OnThisDay1January == null %}`
-`{% else %}`
-`{% for post in site.categories.OnThisDay1January reversed %}`
-`<strong>{{ post.before }}{{ post.date | date: "%e %B %Y" }}{{ post.after }}</strong>`
-`<ul>`
-`<li> ——: <a href="{{ post.url }}"><strong>{{ post.maintitle }}</strong> - {{ post.post_description }}</a></li>`
-`</ul>`
-`{% endfor %}`
-`{% endif %}`
-
-`{% if site.categories.Repeat1January == null %}`
-`{% else %}`
-`{% for post in site.categories.Repeat1January reversed %}`
-`<strong>{{ post.before }}{{ post.date | date: "%e %B %Y" }}{{ post.after }}</strong>`
-`<ul>`
-`<li> ——: <a href="{{ post.url }}"><strong>{{ post.maintitle }}</strong> - {{ post.post_description }}</a></li>`
-`</ul>`
-`{% endfor %}`
-`{% endif %}`
+{% if site.categories.OnThisDay1July == null %}
+<h3>Sorry no known details for today</h3>
+{% else %}
+{% for post in site.categories.OnThisDay1July reversed %}
+<strong>{{ post.before }}{{ post.date | date: "%e %B %Y" }}{{ post.after }}</strong>
+<ul>
+<li> ——: <a class="{{ post.class }}" href="{{ post.url }}"><strong>{{ post.maintitle }}</strong> - {{ post.post_description }}</a></li>
+</ul>
+{% endfor %}
+{% endif %}
