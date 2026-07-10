@@ -17,7 +17,7 @@ A new frontmatter field, `onthisdaylink`, lets you decide whether an On This Day
 {% for post in site.categories.OnThisDay1January reversed %}
 <strong>{{ post.before }}{{ post.date | date: "%e %B %Y" }}{{ post.after }}</strong>
 <ul>
-<li> ——: <a class="{{ post.class }}" href="{{ post.url }}"><strong>{{ post.maintitle }}</strong> - {{ post.post_description }}</a></li>
+<li><a class="{{ post.class }}" href="{{ post.url }}"><strong>{{ post.maintitle }}</strong> - {{ post.post_description }}</a></li>
 </ul>
 {% endfor %}
 {% endif %}
